@@ -3,7 +3,7 @@
 ![clips](https://github.com/user-attachments/assets/9b5aa818-7fd1-48b7-aef6-f3f66a50f949)
 
 ## Overview
-This repository provides python tools to automatically generate vertical short-form social media clips from podcast segments. It includes transcription, face detection, region selection, speaker diarization, caption generation, and video editing. The pipeline is modular, allowing users to run individual scripts or the entire pipeline.
+This repository provides Python tools to automatically generate vertical short-form social media clips from podcast segments, made for seamless integration with GitHub workflows. It includes transcription, face detection, region selection, speaker diarization, caption generation, and video editing. The pipeline is modular, allowing users to run individual scripts or the entire pipeline.
 
 - **Original Project Date:** April 2024
 
