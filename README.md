@@ -1,5 +1,9 @@
 # Podcast Clips Pipeline
 
+## Integration Test
+This is a simple integration test to validate the GitHub integration functionality by making trivial changes to the README file.
+
+
 ![clips](https://github.com/user-attachments/assets/9b5aa818-7fd1-48b7-aef6-f3f66a50f949)
 
 ## Overview
