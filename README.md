@@ -7,6 +7,8 @@ This repository provides python tools to automatically generate vertical short-f
 
 - **Original Project Date:** April 2024
 
+This is a simple change to test GitHub integration functionality.
+
 ## Features
 - Region of interest detection using YOLOv3 person detection
 - Supports multiple subjects in focus simultaneously, dynamically fitting them into the video frame
